@@ -1,0 +1,13 @@
+name = "Create: Shimmer"
+filename = "create-shimmer-1.2.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "666b3bc057e5967c3316977e1d1dc1a84a290a49"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7481682
+project-id = 1289504

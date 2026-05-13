@@ -1,0 +1,13 @@
+name = "Hostile Neural Networks: Extra Data Models"
+filename = "ExtraDataModels-1.21-4.3.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "04e1615e95cba35fbba8eae6f33a648b89059485"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7383275
+project-id = 1010203

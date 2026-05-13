@@ -1,0 +1,13 @@
+name = "FTB Pack Companion"
+filename = "ftb-pack-companion-21.1.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f2e5b45c94d1a1b63607de78576de1986453ed0c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7545385
+project-id = 693963

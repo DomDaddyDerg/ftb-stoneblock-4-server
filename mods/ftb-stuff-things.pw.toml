@@ -1,0 +1,13 @@
+name = "FTB Stuff & Things"
+filename = "ftb-stuff-things-21.1.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "05795908fbe265e68c4632db5b43459644491865"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7878241
+project-id = 1197860

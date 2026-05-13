@@ -1,0 +1,13 @@
+name = "Aaron"
+filename = "aaron-1.21.1-1.11.0-build.269.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c3d02073939660c0e593b426ae7459514edd3155"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8004432
+project-id = 1384284

@@ -1,0 +1,13 @@
+name = "FTB Promoter"
+filename = "ftb-promoter-21.1.60.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f2fab44dfcb9b7d67899fc043e007dd44cf137c9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7028815
+project-id = 1194001

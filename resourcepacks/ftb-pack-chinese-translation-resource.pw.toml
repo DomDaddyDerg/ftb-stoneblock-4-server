@@ -1,0 +1,13 @@
+name = "FTB Pack Chinese Translation Resource"
+filename = "FTB Pack Chinese Translation Resource.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "72ed15d34a5a79345754710e61c3d6b11202cfa9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7773909
+project-id = 1484086

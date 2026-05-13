@@ -1,0 +1,13 @@
+name = "BetterBlockZ"
+filename = "betterblockz-0.2.8-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b78b44adfd58dc17e28edec68940a6cacfcbddf8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7829995
+project-id = 1361873

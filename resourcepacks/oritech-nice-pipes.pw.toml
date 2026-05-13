@@ -1,0 +1,13 @@
+name = "Oritech - Nice Pipes"
+filename = "Oritech - Nice Pipes.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c9c63f4607b8f8a42fb393ac106830370be89038"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6671306
+project-id = 1290002

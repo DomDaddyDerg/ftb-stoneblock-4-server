@@ -1,0 +1,13 @@
+name = "Irregular Implements"
+filename = "irregular-implements-1.21.1-1.10.3-build.237.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aed18de25b20317b46e98dc64b10e180abca79fb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8029761
+project-id = 1340717

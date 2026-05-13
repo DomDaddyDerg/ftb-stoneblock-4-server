@@ -1,0 +1,13 @@
+name = "Custom Machinery Ars Nouveau"
+filename = "custom_machinery_ars-1.2.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "22aeb38ab2459acc4f63d87b888637887b045eea"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7723811
+project-id = 969074

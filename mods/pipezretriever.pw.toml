@@ -1,0 +1,13 @@
+name = "PipezRetriever"
+filename = "pipezretriever-0.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cf64fa9080df90a0f602d698b048bdde0bede441"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7336438
+project-id = 1405188

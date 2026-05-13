@@ -1,0 +1,13 @@
+name = "Roost Ultimate [NEOFORGE/FORGE]"
+filename = "roostultimate_1.21.1-curse-4.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fb2c86be10a4371677930e18214657f3d1589178"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7373929
+project-id = 621910

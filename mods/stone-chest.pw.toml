@@ -1,0 +1,13 @@
+name = "Stone Chest"
+filename = "stonechest-neoforge-1.21.1-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a6a3acaf8e152b5a5aaf45f065d138bd7e1f7d43"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7626248
+project-id = 307052

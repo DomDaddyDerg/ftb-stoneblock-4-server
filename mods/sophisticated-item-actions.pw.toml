@@ -1,0 +1,13 @@
+name = "Sophisticated Item Actions"
+filename = "sophisticateditemactions-1.21.1-0.5.3.250.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6f604052149a07aaf7903981d542f12b726b7e91"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8041927
+project-id = 1419142

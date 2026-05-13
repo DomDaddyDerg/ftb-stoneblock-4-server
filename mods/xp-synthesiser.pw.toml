@@ -1,0 +1,13 @@
+name = "XP Synthesiser"
+filename = "xp_synthesiser-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5d80c0fe66ddd53e3330fbf6fdc0b22e050ecbbc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6830972
+project-id = 1158580

@@ -1,0 +1,13 @@
+name = "Replication: Matter Overflow Tank"
+filename = "replication_matter_overflow-1.21.1-NeoForge-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "74ee1a063830084ef147ac2bced1775b896276bd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7239566
+project-id = 1377863

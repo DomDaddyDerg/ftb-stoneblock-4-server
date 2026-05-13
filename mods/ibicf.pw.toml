@@ -1,0 +1,13 @@
+name = "IBICF (I Believe I Can Fly)"
+filename = "ibicf-neo-7.0.1+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d4d83da7d3a893e4831e23fb625d8a61f28704b3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6863979
+project-id = 517002

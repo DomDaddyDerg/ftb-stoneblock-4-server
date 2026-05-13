@@ -1,0 +1,13 @@
+name = "Tool Kit"
+filename = "ToolKit-neoforge-87.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "92a00f095914ff9239c919dd532d03dae5b84a80"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7506399
+project-id = 324888

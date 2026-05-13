@@ -1,0 +1,13 @@
+name = "MooFluids Modern"
+filename = "moofluids-1.21.1-NeoForge-1.3.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1666a37e8d38ed04161d9931376637e5f97ba32e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7536664
+project-id = 1025842

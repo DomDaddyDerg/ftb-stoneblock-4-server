@@ -1,0 +1,13 @@
+name = "Bookshelf Extended Enchanting Reach"
+filename = "beer-1.21.1-1.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e036eb9e57414a0b97dfbd58fd37983fcebfdab"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6968233
+project-id = 1274736

@@ -1,0 +1,13 @@
+name = "Busy Villagers"
+filename = "busy_villagers-neoforge-2101.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bdfc482c1def157810c38971db043306ace5acf7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7100320
+project-id = 1363832

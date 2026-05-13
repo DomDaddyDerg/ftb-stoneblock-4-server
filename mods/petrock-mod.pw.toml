@@ -1,0 +1,13 @@
+name = "Petrock - Forge"
+filename = "petrock-neo-0.18.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "600d8956869925d65bd8cbf181fe163b2fcfa9ac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7195748
+project-id = 230556

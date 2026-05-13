@@ -1,0 +1,13 @@
+name = "OmniTool"
+filename = "omnitools-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7d8a4a9ff432a22389837373f89da9640dfaa5e4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7437224
+project-id = 1401075

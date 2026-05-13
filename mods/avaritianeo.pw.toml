@@ -1,0 +1,13 @@
+name = "AvaritiaNeo"
+filename = "AvaritiaNeo-1.21-1.2.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "981bfb8d1fd9a52f5b2ba088a9d54c28283d27fb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7940871
+project-id = 1083158

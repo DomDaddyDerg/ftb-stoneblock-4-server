@@ -1,0 +1,13 @@
+name = "Smart Replication Pipes"
+filename = "Better Replication Pipes.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "38db02ba0748f1416b7e512181da0f78ba381118"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6188683
+project-id = 1199550

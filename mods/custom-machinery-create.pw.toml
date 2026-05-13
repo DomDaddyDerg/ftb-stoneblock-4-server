@@ -1,0 +1,13 @@
+name = "Custom Machinery Create"
+filename = "CustomMachineryCreate-1.21.1-1.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1d52acf097ccc8ccd7d4caf636cd1be3184d71f0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7972443
+project-id = 860747

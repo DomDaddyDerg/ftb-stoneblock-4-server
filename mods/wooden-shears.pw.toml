@@ -1,0 +1,13 @@
+name = "Wooden Shears"
+filename = "woodenshears-neoforge-1.21-3.2.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "79e8372c4d72bc00e1affd3a227786174d6b86c6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6753566
+project-id = 443192

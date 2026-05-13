@@ -1,0 +1,13 @@
+name = "JAGS"
+filename = "jags-neo-21.1.5+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "34e79bc6dbd6b3d9f91c88de85456a50aa43f1aa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6717206
+project-id = 517003
